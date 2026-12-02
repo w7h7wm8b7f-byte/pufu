@@ -1,0 +1,24 @@
+# Pufu
+
+> Pufu is an iPhone app that compresses PDF files and photos to under the size a website asks for, such as 1, 2, 5 or 10 MB. Everything happens on your phone: your documents are never uploaded, and there is no account to create.
+
+- Target size: 1, 2, 5, 10 MB, smallest possible, or your own value
+- Works offline, even in airplane mode; nothing is uploaded
+- Opens PDF, JPEG, PNG and HEIC; scans paper with the camera
+- Merges photos and PDFs into one PDF, or shrinks each file separately
+- Splits a file into parts when it can't fit the limit
+- Never makes a PDF bigger: if it's already under the target, it stays as it is
+- No account, no ads, no tracking, no free trial that turns into a charge
+- First file free; iPhone with iOS 17 or later; English, Spanish, Portuguese and Turkish
+
+Pufu is made by Widstudio. App Store: https://apps.apple.com/app/id6841646633
+
+## Guides
+- [Compress a PDF to under 2 MB on iPhone, without uploading it](https://w7h7wm8b7f-byte.github.io/pufu/en/compress-pdf/) (English)
+- [iPhone'da PDF'i yüklemeden 2 MB'ın altına küçültmek](https://w7h7wm8b7f-byte.github.io/pufu/tr/pdf-kucult/) (Türkçe)
+- [Comprimir un PDF a menos de 2 MB en iPhone, sin subirlo](https://w7h7wm8b7f-byte.github.io/pufu/es/comprimir-pdf/) (Español)
+- [Comprimir um PDF para menos de 2 MB no iPhone, sem enviar](https://w7h7wm8b7f-byte.github.io/pufu/pt/comprimir-pdf/) (Português)
+
+## More
+- [Privacy Policy](https://w7h7wm8b7f-byte.github.io/pufu/#en): documents are processed on the iPhone and never uploaded
+- [Support](https://w7h7wm8b7f-byte.github.io/pufu/support/#en)
